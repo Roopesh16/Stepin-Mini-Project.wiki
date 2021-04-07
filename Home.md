@@ -6,4 +6,6 @@ I have 5 folders in this project:
  - **Requirements**
  - **Design**
  - **Implementation**
- - **Test Plan*** 
+ - **Test Plan** 
+
+Click each folder to see the detailed wiki.
