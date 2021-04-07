@@ -3,7 +3,7 @@
 Here I have provided the necessary details about the folders and code description used in this project. Feel free to question any issue.
 
 I have 5 folders in this project:
- - **Requirements**
+ - **[Requirements](https://github.com/Roopesh16/Stepin-Mini-Project/wiki/Requirements)**
  - **Design**
  - **Implementation**
  - **Test Plan** 
