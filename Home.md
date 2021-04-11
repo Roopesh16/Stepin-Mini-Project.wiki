@@ -6,6 +6,6 @@ I have 5 folders in this project:
  - **[Requirements](https://github.com/Roopesh16/Stepin-Mini-Project/wiki/Requirements)**
  - **[Design](https://github.com/Roopesh16/Stepin-Mini-Project/wiki/Design)**
  - **[Implementation](https://github.com/Roopesh16/Stepin-Mini-Project/wiki/Implementation)**
- - **Test Plan** 
+ - **[Test Plan](https://github.com/Roopesh16/Stepin-Mini-Project/wiki/Test-Plan)** 
 
 Click each folder to see the detailed wiki.
