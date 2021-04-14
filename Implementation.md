@@ -11,3 +11,9 @@ This folder contains two files i.e, **src** and **inc**.
    * **printSudoku** - This function prints the solved Sudoku.
 
 2. **src** - This contains the source file, i.e., the main function of the program and all 3 function definitions. The main program contains the sample sudoku and takes input from the user and call the solveSudoku function and if the solution exists, prints using printSudoku, else print **no solution**.
+
+# Test Plan
+
+The test plan is to unit test the program. Firstly, unity files are stored in the **unity** folder. 
+
+In **test_sudoku.c** file, unit testing is done. We check the **safeSudoku**, **solveSudoku** and **printSudoku** functions one by one. I check for both correct and wrong result.
